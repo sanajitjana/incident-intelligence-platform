@@ -8,13 +8,13 @@ One checklist, 48 sittings, one finished project. Tick a box only when the task 
 
 ## The rules that stop you abandoning it
 
-- [ ] **One sitting = one session below** (60 to 90 minutes). Do not start the next one early.
-- [ ] **Every session ends with a git commit and push.** Message format: `S12: add DLQ for failed log events`.
-- [ ] **Never start a session without finishing the previous "Done when".** No jumping ahead.
-- [ ] **New idea? Write it in `PARKING_LOT.md` and go back to the task.** Nothing from the parking lot gets built until Session 48 is done.
-- [ ] **Stuck for 30 minutes? Write the exact error in `STUCK.md`, skip to the next small task in the same session, and come back tomorrow.** Never quit the project over one bug.
-- [ ] **Minimum pace: 4 sessions a week.** At 5 per week you finish in about 10 weeks. At 6 per week, about 8 weeks.
-- [ ] **Public repo from Session 1.** A green CI badge and daily commits keep you honest.
+- [x] **One sitting = one session below** (60 to 90 minutes). Do not start the next one early.
+- [x] **Every session ends with a git commit and push.** Message format: `S12: add DLQ for failed log events`.
+- [x] **Never start a session without finishing the previous "Done when".** No jumping ahead.
+- [x] **New idea? Write it in `PARKING_LOT.md` and go back to the task.** Nothing from the parking lot gets built until Session 48 is done.
+- [x] **Stuck for 30 minutes? Write the exact error in `STUCK.md`, skip to the next small task in the same session, and come back tomorrow.** Never quit the project over one bug.
+- [x] **Minimum pace: 4 sessions a week.** At 5 per week you finish in about 10 weeks. At 6 per week, about 8 weeks.
+- [x] **Public repo from Session 1.** A green CI badge and daily commits keep you honest.
 
 ### Scope lock (do not add to this)
 
@@ -34,11 +34,11 @@ Three Spring Boot services, one log generator, one tiny dashboard:
 
 ### Session 1: Repo and rules
 
-- [ ] Create a public GitHub repo named `incident-intelligence-platform`.
-- [ ] Add `README.md` with a 3-line description of the problem you solve.
-- [ ] Add `.gitignore` (Java, IntelliJ, Maven, Node).
-- [ ] Create `PARKING_LOT.md` and `STUCK.md` (empty files with a title).
-- [ ] Copy the scope lock above into `docs/scope.md`.
+- [x] Create a public GitHub repo named `incident-intelligence-platform`.
+- [x] Add `README.md` with a 3-line description of the problem you solve.
+- [x] Add `.gitignore` (Java, IntelliJ, Maven, Node).
+- [x] Create `PARKING_LOT.md` and `STUCK.md` (empty files with a title).
+- [x] Copy the scope lock above into `docs/scope.md`.
 
 **Done when:** repo is public and has 5 files pushed.
 
