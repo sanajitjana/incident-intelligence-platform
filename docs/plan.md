@@ -9,7 +9,7 @@ One checklist, 48 sittings, one finished project. Tick a box only when the task 
 ## The rules that stop you abandoning it
 
 - [x] **One sitting = one session below** (60 to 90 minutes). Do not start the next one early.
-- [x] **Every session ends with a git commit and push.** Message format: `S12: add DLQ for failed log events`.
+- [ ] **Every session ends with a git commit and push.** Message format: `S12: add DLQ for failed log events`.
 - [x] **Never start a session without finishing the previous "Done when".** No jumping ahead.
 - [x] **New idea? Write it in `PARKING_LOT.md` and go back to the task.** Nothing from the parking lot gets built until Session 48 is done.
 - [x] **Stuck for 30 minutes? Write the exact error in `STUCK.md`, skip to the next small task in the same session, and come back tomorrow.** Never quit the project over one bug.
