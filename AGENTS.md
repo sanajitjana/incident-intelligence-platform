@@ -21,23 +21,20 @@ Avoid vague descriptions such as "this rule should be changed" or "this needs im
 - Include a small before-and-after example whenever possible.
 - Explain why the suggested solution is better.
 
-### 4. Use this mandatory review format
+### 4. Follow the caller's required output schema
 
-**[Priority] Short issue title**
-
-**Location:** `path/to/file.md`, Line XX
-
-**Problematic code:**
-Quote the exact problematic line.
-
-**Issue:**
-Explain the problem in simple, direct language.
-
-**Suggested fix:**
-Show the exact change required.
-
-**Reason:**
-Explain why this change resolves the issue.
+- Always follow the output format and schema required by the review runner or caller.
+- Never force a Markdown template when the caller requires JSON or another structured format.
+- Apply the following review guidelines within the caller's required format:
+  - **Priority:** Clearly identify the severity.
+  - **Location:** Include the exact file path and line number whenever supported.
+  - **Problem:** Quote or identify the problematic code.
+  - **Explanation:** Explain what is wrong and why it matters.
+  - **Suggested fix:** Provide a concrete, actionable solution.
+  - **Reason:** Explain why the suggested change resolves the issue.
+- If the required schema does not support a particular field, do not violate the schema to include it.
+- Never invent file paths, line numbers, or code references.
+- Keep every review finding clear, concise, and actionable.
 
 ### 5. Avoid unclear comments
 - Never refer to a line indirectly.
