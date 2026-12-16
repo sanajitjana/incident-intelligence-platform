@@ -13,7 +13,7 @@ One checklist, 48 sittings, one finished project. Tick a box only when the task 
 - [x] **Never start a session without finishing the previous "Done when".** No jumping ahead.
 - [x] **New idea? Write it in `PARKING_LOT.md` and go back to the task.** Nothing from the parking lot gets built until Session 48 is done.
 - [x] **Stuck for 30 minutes? Write the exact error in `STUCK.md`, skip to the next small task in the same session, and come back tomorrow.** Never quit the project over one bug.
-- [x] **Minimum pace: 4 sessions a week.** At 5 per week you finish in about 10 weeks. At 6 per week, about 8 weeks.
+- [ ] **Minimum pace: 4 sessions a week.** At 5 per week you finish in about 10 weeks. At 6 per week, about 8 weeks.
 - [x] **Public repo from Session 1.** A green CI badge and daily commits keep you honest.
 
 ### Scope lock (do not add to this)
