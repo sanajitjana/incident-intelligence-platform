@@ -63,13 +63,17 @@ Review findings follow the format in `AGENTS.md`: exact file and line, what is w
 
 ### 6. Merge
 
-Use **Squash and merge**, then delete the branch.
+Use **Squash and merge**, then delete the remote branch on GitHub.
+
+Clean up the local branch after confirming the PR shows as merged:
 
 ```powershell
 git checkout main
 git pull origin main
-git branch -d s02-tools-setup
+git branch -D s02-tools-setup
 ```
+
+Use `-D` (force), not `-d`. A squash merge creates a new commit on `main`, so Git cannot see the original branch commits as merged and `git branch -d` refuses with "not fully merged". Only use `-D` after the PR is confirmed merged, because it deletes unmerged work without a check.
 
 ## Definition of done for a PR
 
