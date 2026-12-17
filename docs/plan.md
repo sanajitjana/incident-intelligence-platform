@@ -488,9 +488,7 @@ Three Spring Boot services, one log generator, one tiny dashboard:
 - [ ] Record a 3 to 5 minute demo: inject a failure, watch the incident appear, read the RCA report, ask the assistant a question.
 - [ ] Add the demo link to the README.
 - [ ] Create a `v1.0.0` GitHub release and tag.
-- [ ] Update your resume with only the features you really built and the real numbers from `docs/benchmarks.md`.
 - [ ] Write a Medium article about the project and the lessons learned.
-- [ ] Prepare answers for these 5 questions: scaling, latency, context, hallucinations, failures.
 
 **Done when:** the project is public, finished and explainable. Celebrate, then and only then open `PARKING_LOT.md`.
 
